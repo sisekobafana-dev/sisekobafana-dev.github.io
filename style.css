@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff4d6d, #ffb3c6);
+    font-family: "Comic Sans MS", cursive;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 120px;
+    z-index: 2;
+    position: relative;
+}
+
+h1 {
+    font-size: 48px;
+    color: white;
+}
+
+h2 {
+    font-size: 32px;
+    color: #fff0f3;
+}
+
+.buttons {
+    margin-top: 40px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 24px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.yes {
+    background-color: white;
+    color: #ff4d6d;
+    font-weight: bold;
+}
+
+.no {
+    background-color: #ffccd5;
+    color: #ff4d6d;
+    position: absolute;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    color: white;
+    font-size: 18px;
+}
+
+/* Floating scattered hearts */
+.floating-heart {
+    position: absolute;
+    font-size: 28px;              /* decent base size */
+    opacity: 0.8;
+    animation: floatUp 12s linear infinite,
+               pulse 3s ease-in-out infinite;
+}
+
+/* Floating upward */
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh);
+    }
+    100% {
+        transform: translateY(-120vh);
+    }
+}
+
+/* Gentle pulsing */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+
+/* Cursor hearts */
+.cursor-heart {
+    position: fixed;
+    pointer-events: none;
+    font-size: 22px;
+    animation: heartFloat 1.5s ease-out forwards;
+}
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-40px) scale(0.5);
+        opacity: 0;
+    }
+}
+
+/* Cursor hearts spelling NANDI */
+.cursor-heart {
+    position: fixed;
+    pointer-events: none;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 8px #ff4d6d;
+    animation: heartFloat 1.8s ease-out forwards;
+}
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-50px) scale(0.6);
+        opacity: 0;
+    }
+}
+
+/* Heart-shaped floating hearts */
+.floating-heart {
+    position: absolute;
+    font-size: 30px;
+    opacity: 0.85;
+    animation: floatUp 14s linear infinite,
+               pulse 3.5s ease-in-out infinite;
+}
+
+/* Float upward */
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-140vh);
+    }
+}
+
+/* Gentle pulse */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+/* Heart explosion animation */
+@keyframes explode {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--x, 0), var(--y, 0)) scale(0.5);
+    }
+}
+
+.scam-link {
+    color: hotpink;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.scam-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
